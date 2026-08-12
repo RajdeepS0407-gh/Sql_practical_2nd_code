@@ -1,0 +1,17 @@
+-- create
+CREATE TABLE RBU (
+    empld INTEGER PRIMARY KEY,
+    name TEXT NOT NULL,
+    dept TEXT NOT NULL
+);
+
+-- insert
+INSERT INTO RBU  VALUES (0001, 'RAJ', 'Sales');
+INSERT INTO RBU  VALUES (0002, 'JATAN', ' EXECUTIVE');
+INSERT INTO RBU  VALUES (0003, 'CHAITANYA', 'INDUSTRY EXECUTIVE');
+
+-- fetch
+SELECT * FROM RBU WHERE dept = 'SMART';
+insert into rbu values (0004, 'PARTH', 'SMART');
+SELECT * FROM RBU WHERE dept = 'SMART';
+
