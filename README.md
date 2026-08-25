@@ -47,7 +47,15 @@ SELECT * FROM RBU WHERE dept = 'SMART';
 empId | name  | dept
 ---------------------
 4     | PARTH | SMART
--_________________________________________________________________________________________________-
+-________________________________________________________________________________________________-
+6. Normalization Analysis (Normal Forms):
+
+- 1NF (First Normal Form): SATISFIED. Every column (empId, name, dept) contains atomic, single values per cell, and there are no repeating groups.
+- 2NF (Second Normal Form): SATISFIED. The primary key (empId) consists of a single column, so no partial dependencies can exist.
+- 3NF (Third Normal Form): SATISFIED. All non-key attributes (name, dept) depend directly on the primary key (empId), meaning there are no transitive dependencies.
+- BCNF (Boyce-Codd Normal Form): SATISFIED. Every functional dependency in the table relies entirely on a candidate key (empId).
+
+-________________________________________________________________________________________________-
                                             --END--
 
 
